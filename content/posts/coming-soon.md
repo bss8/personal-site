@@ -1,7 +1,7 @@
 ---
 title: "Engineering Notes"
 date: 2026-02-12
-draft: false
+draft: true
 ---
 
 Long-form technical writing on:
