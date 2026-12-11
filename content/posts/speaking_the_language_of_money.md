@@ -5,19 +5,6 @@ draft: false
 description: "Money has it's own language; you need to be fluent in it to successfully siphon some for your needs from the overall flow of money through your enterprise."  
 ---
 
-<style>
-    blockquote {
-        margin: 10px 0;
-        padding: 8px 14px;
-        border-left: 3px solid #75adde;
-        background: rgba(117, 173, 222, 0.08);
-        color: inherit;
-        font-style: normal;
-        font-weight: normal;
-        page-break-inside: avoid;
-    }
-</style>
-
 > "If you can't explain it in $dollars, you can't explain it." - Me (I think)
 
 You need money. More importantly you need a lot of money that isn't yours - and you need to convince someone else to give it to you. 

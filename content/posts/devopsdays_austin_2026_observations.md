@@ -6,20 +6,6 @@ description: "My experiences at DevOps Days Austin 2026 - the changing nature of
 ---
 
 
-<style>
-    blockquote {
-        margin: 10px 0;
-        padding: 8px 14px;
-        border-left: 3px solid #75adde;
-        background: rgba(117, 173, 222, 0.08);
-        color: inherit;
-        font-style: normal;
-        font-weight: normal;
-        page-break-inside: avoid;
-    }
-</style>
-
-
 ### ![chevron_right](/icons/chevron_right.svg) &nbsp; [Download PDF Version](/files/DevOpsDays-Austin-2026-Observations.pdf)
 
 <img src="/images/devopsdays-austin-2026/1000002395.jpg" alt="Selfie of me (Boris) at DevOpsDays Austin 2026" width="300px"/>

@@ -249,3 +249,21 @@ nav a:hover {
     font-size: 0.8rem;
     color: var(--muted);
 }
+
+blockquote {
+    margin: 10px 0;
+    padding: 8px 14px;
+    border-left: 3px solid #75adde;
+    background: rgba(117, 173, 222, 0.08);
+    color: inherit;
+    font-style: normal;
+    font-weight: normal;
+    page-break-inside: avoid;
+}
+
+.post-description {
+    margin: 0.25rem 0 0;
+    font-size: 0.85rem;
+    font-style: italic;
+    opacity: 0.75;
+}
